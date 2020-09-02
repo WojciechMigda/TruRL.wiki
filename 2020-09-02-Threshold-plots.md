@@ -69,7 +69,12 @@ if __name__ == '__main__':
 ```
 
 ### Data
-`/experiments/step2000_T`
+Location: `/experiments/step2000_T`
+
+Logs were created by running `/experiments/run.sh` script (invocation parameters hardcoded inside). Logs were transformed into CSV file with averaged runs by executing `/experiments/run_csv.py`:
+```
+./run_csv.py steps_2000.csv run_test1.log run_test2.log run_test3.log
+```
 
 ### Commit
 5897be30ced4d350d4b2ad0398b3488a36f75331
