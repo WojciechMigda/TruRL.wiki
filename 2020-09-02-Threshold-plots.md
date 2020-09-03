@@ -78,3 +78,7 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 
 ### Commit
 5897be30ced4d350d4b2ad0398b3488a36f75331
+
+### Future steps
+* examine Threshold plots for smaller `max_episode_steps` values (see [[2020-09-03 Threshold plots]]),
+* revisit the problem,
