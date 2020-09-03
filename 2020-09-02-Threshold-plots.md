@@ -29,6 +29,8 @@ Conclusions:
 * Threshold of 80,000 improves barely, but the average reward is far from 2000,
 
 ### Plotting script
+`steps_2000_T.py`
+
 ```python
 #!/usr/bin/python3
 # -*- coding: utf-8 -*-
@@ -39,7 +41,7 @@ import pandas as pd
 
 
 def main():
-    df = pd.read_csv('steps_2000.csv', header=None, names=['8k', '20k', '80k'])
+    df = pd.read_csv('steps_2000_T.csv', header=None, names=['8k', '20k', '80k'])
 
     import matplotlib.pyplot as plt
 
