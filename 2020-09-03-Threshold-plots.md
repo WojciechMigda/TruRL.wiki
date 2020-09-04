@@ -127,4 +127,4 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 5cbe3ab2ff800c21706febcebff0029a81241206
 
 ### Follow-up steps
-* examine plot for T=32000 and s=8.0, or something similar
+* examine plot for T=32000 and s=8.0, or something similar ✅ [[2020-09-04 Threshold plots]]
