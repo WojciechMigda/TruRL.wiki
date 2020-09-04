@@ -79,7 +79,7 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 ```
 
 ### Commit
-ac463cc7baaff72e8ef975bddc948e1f43ff7188
+e9cd6e9b4dbbdc3a679ac23e6eea45a2b1286cc6
 
 ### Future steps
 * compare with plots made for larger Threshold
