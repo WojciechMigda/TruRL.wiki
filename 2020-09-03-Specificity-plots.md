@@ -128,4 +128,4 @@ b134b96c7a3962757e5c11760bf71f7e6b5fcdee
 
 ### Follow-up steps
 * compare with plots made for larger Threshold
-* examine larger specificity, maybe 12, 16?
+* examine larger specificity, maybe 12, 16? ✅ [[2020-09-04 Specificity plots]]
