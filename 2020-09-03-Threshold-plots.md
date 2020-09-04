@@ -22,6 +22,7 @@ TsetliniClassifierBitwise({
 Four threshold values were examined: 4000, 8000, 16,000, and 32,000.
 
 ![Plot](https://user-images.githubusercontent.com/3889167/92149557-75bd6f00-ee1e-11ea-9140-a10d656f8865.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/92242525-33e50500-eec0-11ea-8a50-710fa9a3b128.png)
 
 Conclusions:
 * performance of the model gradualy improves with larger Threshold values,
@@ -70,6 +71,49 @@ def main():
 if __name__ == '__main__':
     plac.call(main)
 ```
+`steps_200_s_AUC.py`
+
+```python
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+
+import plac
+import numpy as np
+import pandas as pd
+
+
+def main():
+    df = pd.read_csv('steps_200_T.csv', header=None, names=['4k', '8k', '16k', '32k'])
+
+    df = df.cumsum(axis=0)
+
+    import matplotlib.pyplot as plt
+
+    plt.figure()
+
+    lw = 2
+
+    plt.plot(df.index + 1, df['4k'], lw=lw, color='orange', alpha=0.7, label='T=4k')
+    plt.plot(df.index + 1, df['8k'], lw=lw, color='red', alpha=0.7, label='T=8k')
+    plt.plot(df.index + 1, df['16k'], lw=lw, color='purple', alpha=0.7, label='T=16k')
+    plt.plot(df.index + 1, df['32k'], lw=lw, color='navy', alpha=0.7, label='T=32k')
+
+    plt.xlabel("Episode")
+    plt.ylabel("Avg. cumulative reward")
+
+    plt.xlim(1, 1000)
+    plt.ylim(0, 170000)
+
+    plt.title("Averaged 10x runs, 200 steps\n[3200 clauses, s=4.0]")
+    plt.legend(loc='top left')
+
+    plt.show()
+    return 0
+
+
+if __name__ == '__main__':
+    plac.call(main)
+```
 
 ### Data
 Location: `/experiments/step200_T`
@@ -80,7 +124,7 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 ```
 
 ### Commit
-e9cd6e9b4dbbdc3a679ac23e6eea45a2b1286cc6
+5cbe3ab2ff800c21706febcebff0029a81241206
 
-### Future steps
+### Follow-up steps
 * examine plot for T=32000 and s=8.0, or something similar
