@@ -7,3 +7,5 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 [[2020-09-03 Specificity plots]]
 
 [[2020-09-04 # of clauses plots]]
+
+[[2020-09-04 Specificity plots]] follow-up to [[2020-09-03 Specificity plots]], with s={8.0, 12.0, 16.0}
