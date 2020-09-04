@@ -128,4 +128,4 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 465a462114ba539a8f770068b6a2939b31291371
 
 ### Follow-up steps
-* ?
+* plot for T=32000
