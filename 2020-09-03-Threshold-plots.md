@@ -80,7 +80,7 @@ Logs were created by running `/experiments/run.sh` script (invocation parameters
 ```
 
 ### Commit
-3cc8f47a7246c9d9a9aab28230465c0df1a0e2f1
+e9cd6e9b4dbbdc3a679ac23e6eea45a2b1286cc6
 
 ### Future steps
 * examine plot for T=32000 and s=8.0, or something similar
