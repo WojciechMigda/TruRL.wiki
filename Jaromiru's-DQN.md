@@ -11,3 +11,5 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 [[2020-09-04 Specificity plots]] follow-up to [[2020-09-03 Specificity plots]], with s={8.0, 12.0, 16.0}
 
 [[2020-09-04 Threshold plots]] follow-up to [[2020-09-03 Threshold plots]], with s=8.0 and T=32000
+
+[[2020-09-05 # of clauses plots]] follow-up tp [[2020-09-04 # of clauses plots]], with T=32000, # of clauses={800, 1600, 2400, 3200}
