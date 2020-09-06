@@ -17,7 +17,7 @@ TsetliniClassifierBitwise({
         "verbose": false
     })
 ```
-Five threshold values were examined: 8.0, 12.0, and 16.0.
+Three threshold values were examined: 8.0, 12.0, and 16.0.
 
 ![Plot](https://user-images.githubusercontent.com/3889167/92280076-f0f35380-eef8-11ea-97e2-b54a7ccc7818.png)
 ![AUC Plot](https://user-images.githubusercontent.com/3889167/92280081-f51f7100-eef8-11ea-8b8d-350412c55f07.png)
