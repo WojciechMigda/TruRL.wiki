@@ -16,6 +16,7 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-06 Specificity plots]] follow-up fot T=32000, with s={2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0}
 
+[[2020-09-07 Encoding plots]] T=32000, s=4.0, C=3200
 
 ***
 
