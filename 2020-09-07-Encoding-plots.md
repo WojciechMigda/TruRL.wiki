@@ -126,7 +126,7 @@ if __name__ == '__main__':
 ```
 
 ### Data
-Location: `/experiments/2020-09-07_step200_encoding`
+Location: `/experiments/2020-09-06_step200_encoding`
 
 Logs were created by running `/experiments/run.sh` script (invocation parameters hardcoded inside). Logs were transformed into CSV file with averaged runs by executing `/experiments/run_csv.py`:
 ```
