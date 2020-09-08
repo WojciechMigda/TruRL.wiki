@@ -18,12 +18,12 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-07 Encoding plots]] T=32000, s=4.0, C=3200
 
-[[2020-09-07 Threshold offset plots]] T=32000, s=4.0, C=3200
+[[2020-09-07 Threshold offset plots]] T=32000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
+
+[[2020-09-07 max_weight plots]] T=32000, s=4.0, C=3200
 
 ***
 
 TODO:
-* dependency on threshold_min, T=32000, s=4.0, C=3200
 * dependency on max_weight, T=32000, s=4.0, C=3200
-* ~~dependency on encoding scheme changes, T=32000, s=4.0, C=3200~~
 * dependency on sample memory size
