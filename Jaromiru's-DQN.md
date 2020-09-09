@@ -28,7 +28,7 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-09 Threshold offset plots]] T=32000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
 
-[[2020-09-09 Threshold offset plots]] T=64000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
+[[2020-09-09 Threshold offset plots T=64k]] T=64000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
 
 ***
 
