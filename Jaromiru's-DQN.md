@@ -37,4 +37,4 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 ***
 
 ### TODO:
-* dependency on sample memory size
+* other loss functions
