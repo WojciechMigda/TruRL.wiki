@@ -31,12 +31,12 @@ Four Threshold offset values were examined: 0, 400, 800, and 1600.
 
 Conclusions:
 * increasing Threshold from 32000 to 64000 (2x) helps with learning,
-* using Threshold offsets boosts speed. This better performance is kept, in contrast to the experiment with Threshold of 32000,
+* using Threshold offsets boosts learning speed. This improved performance is kept, in contrast to the experiment with Threshold of 32000,
 * with Threshold offset Toff=1600 the model maintains averaged reward above 200,
 * used parameter set is insufficient to learn the model so as it would get close to an average reward of 500.
 
 ### Plotting scripts
-`steps_200_Toff.py`
+`steps_500_Toff.py`
 
 ```python
 #!/usr/bin/python3
@@ -77,7 +77,7 @@ def main():
 if __name__ == '__main__':
     plac.call(main)
 ```
-`steps_200_Toff_AUC.py`
+`steps_500_Toff_AUC.py`
 
 ```python
 #!/usr/bin/python3
