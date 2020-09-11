@@ -33,6 +33,7 @@ For the MAE loss function two samples' memory size values were examined: 10000 a
 Conclusions:
 * initially, the model exhibits steep reward increase that was not seen in previous experiments with and without Threshold offset,
 * after initial sharp increase the model performance collapses and fails to pick up steam again, oscilating around low reward values,
+* larger sample memory size appears to be an improvement,
 
 ### Plotting scripts
 `steps_500_MAE.py`
