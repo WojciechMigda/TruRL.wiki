@@ -35,6 +35,17 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 [[2020-09-10 Threshold offset plots T=80k]] T=80000, s=4.0, C=3200, with Toff={0, 1600, 3200}
 
 ***
+### Loss functions
+
+[[2020-09-11 MAE loss function for max_episode_steps=200]]
+
+[[2020-09-11 MAE loss function for max_episode_steps=500]]
+
+[[2020-09-11 berHu loss function for max_episode_steps=200]]
+
+[[2020-09-11 berHu loss function for max_episode_steps=500]]
+
+***
 
 ### TODO:
 * other loss functions
