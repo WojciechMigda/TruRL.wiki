@@ -1,4 +1,4 @@
-## Specificity plot for `max_episode_steps=200`
+## Samples memory size plot for `max_episode_steps=200`
 
 Run parameters:
 ```
