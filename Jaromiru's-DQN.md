@@ -50,3 +50,4 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 ### TODO:
 * other loss functions
 * effect of training EPOCHs
+* effect of LAMBDA (rate of EPSILON decay)
