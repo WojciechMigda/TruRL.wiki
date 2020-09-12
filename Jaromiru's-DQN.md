@@ -51,3 +51,4 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 * other loss functions
 * effect of training EPOCHs
 * effect of LAMBDA (rate of EPSILON decay)
+* effect of max_weight on MAE and L1+2 loss functions
