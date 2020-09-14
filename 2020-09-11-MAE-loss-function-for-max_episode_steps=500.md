@@ -1,5 +1,7 @@
 ## Samples memory size plot for `max_episode_steps=500`
 
+_Edited on 2020-09-14 to add `max_weight` experiment with Memory size of 25000._
+
 Run parameters:
 ```
 Episodes: 1000
@@ -26,14 +28,16 @@ TsetliniClassifierBitwise({
     })
 ```
 
-For the MAE loss function two samples' memory size values were examined: 10000 and 100000. The latter was used in original Jaromiru's experiments.
+For the MAE loss function three samples' memory size values were examined: 10000, 25000, and 100000. The latter was used in original Jaromiru's experiments. For M=25000 max_weight was set to 100 to examine effects of overfitting.
 
-![Plot](https://user-images.githubusercontent.com/3889167/92975527-c2412400-f488-11ea-9758-c8eb1a33aa03.png)
+![Plot](https://user-images.githubusercontent.com/3889167/93093205-b29c2800-f6a0-11ea-9613-bc535f8556e4.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/93093211-b465eb80-f6a0-11ea-95f7-97d536dae524.png)
 
 Conclusions:
-* initially, the model exhibits steep reward increase that was not seen in previous experiments with and without Threshold offset,
-* after initial sharp increase the model performance collapses and fails to pick up steam again, oscilating around low reward values,
+* initially, the models without `max_weight` limit exhibits steep reward increase that was not seen in previous experiments with and without Threshold offset,
+* after initial sharp increase those models performance collapses and fails to pick up steam again, oscilating around low reward values,
 * larger sample memory size appears to be an improvement,
+* introducing `max_weight` limitation changes the learning behaviour and the model seems to maintain its performance,
 
 ### Plotting scripts
 `steps_500_MAE.py`
@@ -48,7 +52,7 @@ import pandas as pd
 
 
 def main():
-    df = pd.read_csv('steps_500_MAE.csv', header=None, names=['M10k', 'M100k'])
+    df = pd.read_csv('steps_500_MAE.csv', header=None, names=['M10k', 'M100k', 'M25k_w'])
 
     import matplotlib.pyplot as plt
 
@@ -58,6 +62,7 @@ def main():
 
     plt.plot(df.index + 1, df['M10k'], lw=lw, color='orange', alpha=0.7, label='M=10k')
     plt.plot(df.index + 1, df['M100k'], lw=lw, color='red', alpha=0.7, label='M=100k')
+    plt.plot(df.index + 1, df['M25k_w'], lw=lw, color='purple', alpha=0.7, label='M=25k max_weight=100')
 
     plt.xlabel("Episode")
     plt.ylabel("Avg. reward")
@@ -87,9 +92,10 @@ import pandas as pd
 
 
 def main():
-    df = pd.read_csv('steps_500_MAE.csv', header=None, names=['M10k', 'M100k'])
+    df = pd.read_csv('steps_500_MAE.csv', header=None, names=['M10k', 'M100k', 'M25k_w'])
 
     df = df.cumsum(axis=0)
+    print(df.max(axis=0))
 
     import matplotlib.pyplot as plt
 
@@ -99,6 +105,7 @@ def main():
 
     plt.plot(df.index + 1, df['M10k'], lw=lw, color='orange', alpha=0.7, label='M=10k')
     plt.plot(df.index + 1, df['M100k'], lw=lw, color='red', alpha=0.7, label='M=100k')
+    plt.plot(df.index + 1, df['M25k_w'], lw=lw, color='purple', alpha=0.7, label='M=25k max_weight=100')
 
     plt.xlabel("Episode")
     plt.ylabel("Avg. cumulative reward")
@@ -122,8 +129,9 @@ Location: `/experiments/2020-09-11_step500_MAE`
 
 Logs were created by running `/experiments/run.sh` script (invocation parameters hardcoded inside). Logs were transformed into CSV file with averaged runs by executing `/experiments/run_csv.py`:
 ```
-../run_csv.py steps_500_MAE.csv run_test6.log run_test7.log
+../run_csv.py steps_500_MAE.csv run_test6.log run_test7.log run_test9.log
 ```
 
 ### Commit
 a98dd6b6e206c434b8c6a0297295ae254ba60df4
+854203e341b0cfdd0c8938379b5cacf9b9bc1e31 Experiment with `max_weight=100`
