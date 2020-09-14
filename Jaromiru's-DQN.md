@@ -40,7 +40,7 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-11 MAE loss function for max_episode_steps=200]]
 
-[[2020-09-11 MAE loss function for max_episode_steps=500]]. Best AUC: M=25000/max_weight=200: 278038.6
+[[2020-09-11 MAE loss function for max_episode_steps=500]]. Best AUC: M=25000/max_weight=100: 278038.6
 
 [[2020-09-11 berHu loss function for max_episode_steps=200]]
 
