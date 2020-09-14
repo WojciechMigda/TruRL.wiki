@@ -35,6 +35,8 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-10 Threshold offset plots T=80k]] T=80000, s=4.0, C=3200, with Toff={0, 1600, **3200**}. Best AUC: Toff=3200: 289102.1
 
+[[2020-09-14 # of clauses plots]] T=80000, C={3200, 6400, 8000}. Best AUC: C=6400: 101629.1
+
 ***
 ### Loss functions
 
