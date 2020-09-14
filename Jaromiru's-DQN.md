@@ -28,11 +28,12 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 ### `max_episode_steps=500`
 
-[[2020-09-09 Threshold offset plots]] T=32000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
+#### Memory size=10000
+[[2020-09-09 Threshold offset plots]] T=32000, s=4.0, C=3200, with Toff={**0**, 400, 800, 1600}. Best AUC: Toff=0: 95458.7
 
-[[2020-09-09 Threshold offset plots T=64k]] T=64000, s=4.0, C=3200, with Toff={0, 400, 800, 1600}
+[[2020-09-09 Threshold offset plots T=64k]] T=64000, s=4.0, C=3200, with Toff={0, 400, 800, **1600**}. Best AUC: Toff=1600: 228098.2
 
-[[2020-09-10 Threshold offset plots T=80k]] T=80000, s=4.0, C=3200, with Toff={0, 1600, 3200}
+[[2020-09-10 Threshold offset plots T=80k]] T=80000, s=4.0, C=3200, with Toff={0, 1600, **3200**}. Best AUC: Toff=3200: 289102.1
 
 ***
 ### Loss functions
