@@ -19,7 +19,7 @@ TsetliniClassifierBitwise({
         "verbose": false
     })
 ```
-Seven number of clauses values were examined: 800, 1600, 2400, 3200, and 6400.
+Five number of clauses values were examined: 800, 1600, 2400, 3200, and 6400.
 
 ![Plot](https://user-images.githubusercontent.com/3889167/93089480-a95c8c80-f69b-11ea-895a-6853225780f0.png)
 ![AUC Plot](https://user-images.githubusercontent.com/3889167/93089489-abbee680-f69b-11ea-9a39-1b0a7a683d0e.png)
