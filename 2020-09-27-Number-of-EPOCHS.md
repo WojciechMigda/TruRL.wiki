@@ -39,6 +39,7 @@ Conclusions:
 
 ### Plotting scripts
 `steps_200_nepochs.py`
+```
 #!/usr/bin/python3
 # -*- coding: utf-8 -*-
 
@@ -78,6 +79,7 @@ if __name__ == '__main__':
     plac.call(main)
 ```
 `steps_200_nepochs_AUC.py`
+```
 #!/usr/bin/python3
 # -*- coding: utf-8 -*-
 
