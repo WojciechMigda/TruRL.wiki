@@ -28,6 +28,8 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-24 # of clauses plots without boost_tpf]] T=32000, s=4.0, M=100000
 
+[[2020-09-27 Number of EPOCHS]] T=32000, s=4.0
+
 ### `max_episode_steps=500`
 
 #### Memory size=10000
