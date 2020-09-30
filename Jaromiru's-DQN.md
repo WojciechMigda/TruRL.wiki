@@ -52,6 +52,8 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2020-09-11 berHu loss function for max_episode_steps=500]]. Best AUC: C=5E-4: 331303.7
 
+[[2020-09-30 L1+L2 loss function for max_episode_steps=500]]. Best AUC: C1=0.1: 358010.2
+
 ***
 
 ### TODO:
