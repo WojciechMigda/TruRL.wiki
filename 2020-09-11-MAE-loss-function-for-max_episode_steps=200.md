@@ -1,4 +1,4 @@
-## Samples memory size plot for `max_episode_steps=200`
+## Samples memory size plot for `max_episode_steps=200` and MAE loss function
 
 Run parameters:
 ```
