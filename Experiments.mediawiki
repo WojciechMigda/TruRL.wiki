@@ -1,1 +1,3 @@
 [[Jaromiru's DQN - Cartpole]]
+
+[[Jaromiru's DQN - Wavy]]
