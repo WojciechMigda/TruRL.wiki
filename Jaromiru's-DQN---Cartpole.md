@@ -32,6 +32,8 @@ Basic cartpole agent from https://jaromiru.com/2016/10/03/lets-make-a-dqn-implem
 
 [[2021-01-03 Summary]] Summary of work so far
 
+[[2021-01-04 RL:Gamma]] T=32000, s=4.0
+
 ### `max_episode_steps=500`
 
 #### Memory size=10000
