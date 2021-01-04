@@ -164,7 +164,7 @@ Each point was collected for a single batch (64 samples) and consists of minimum
 
 There are number of episodes (100) * number of steps (200) points for each run. The values plotted are averages from those 10 runs.
 
-![Q function](https://user-images.githubusercontent.com/3889167/103569913-71868880-4ec8-11eb-9f2c-edd40719efe0.png)
+![Q function](https://user-images.githubusercontent.com/3889167/103571623-831d5f80-4ecb-11eb-9512-825e8accfde5.png)
 
 The plot shows that the values are stable during the run.
 
