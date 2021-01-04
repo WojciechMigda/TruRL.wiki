@@ -1,6 +1,6 @@
 ## 2021-01-04
 
-First official Wavy experiment that seems to work was ran.
+First official Wavy experiment that seems to work was run.
 
 Code was checked out from this hash `94514cc8151df3341ce6d89d8b0b99ed1b0aa978`.
 
