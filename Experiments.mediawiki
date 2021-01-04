@@ -1,1 +1,1 @@
-[[Jaromiru's DQN]]
+[[Jaromiru's DQN - Cartpole]]
