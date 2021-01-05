@@ -1,3 +1,31 @@
+## 2021-01-05
+
+Program's capabilities were extended:
+(commit `ff895bc6a2c71aa28ccb72d64735d949aa8c5ea1`)
+
+### Generator functions
+With this release there are six functions available:
+
+![01_sine](https://user-images.githubusercontent.com/3889167/103704470-aae2f500-4fa9-11eb-89d7-5c0a78a0b33f.png)
+![02_two_sines](https://user-images.githubusercontent.com/3889167/103704476-ad454f00-4fa9-11eb-9e5c-ae703054aa0a.png)
+![03_noisy_sine](https://user-images.githubusercontent.com/3889167/103704482-af0f1280-4fa9-11eb-8753-c039ac46a958.png)
+![04_noisier_sine](https://user-images.githubusercontent.com/3889167/103704486-b0d8d600-4fa9-11eb-9185-00e8749c1662.png)
+![05_noisy_two_sines](https://user-images.githubusercontent.com/3889167/103704492-b2a29980-4fa9-11eb-8ca8-f9a9c9ede963.png)
+![06_noisier_two_sines](https://user-images.githubusercontent.com/3889167/103704497-b46c5d00-4fa9-11eb-807d-11f70e23ee60.png)
+
+All can be selected from the command line.
+
+### Actions specification
+Gym actions can be passed from the command line.
+
+## 2021-01-05
+
+Two new experiments were completed with yesterday's setup as a baseline
+1. learning with gamma={0.80, 0.90, 0.95}
+2. learning with number of clauses C={1600, 800}
+
+Raports to be added.
+
 ## 2021-01-04
 
 First official Wavy experiment that seems to work was run.
