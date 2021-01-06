@@ -58,7 +58,7 @@ TsetliniClassifierBitwise({
 Gym: <TimeLimit<WavyMarketEnv, Actions=[<Actions.HOLD: 0>, <Actions.BUY100: 1>, <Actions.SELL100: 2>]>>
 ```
 
-Four values of C were evaluated: 3200 (from yesterday's experiment), 1600, and 800.
+Three values of C were evaluated: 3200 (from yesterday's experiment), 1600, and 800.
 
 All other parameters were the same as in yesterday's experiment (baseline).
 
