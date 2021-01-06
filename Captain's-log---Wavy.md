@@ -1,3 +1,9 @@
+## 2021-01-06
+
+Two experimented were completed. Both focused on a two-sine (02_two_sines) function generator. One experiment varied gamma, the other varied the number of clauses.
+
+Two new experiments were started. Both were following the approach excercised in past days, only the function generator used was the noisy sine (03_noisy_sine).
+
 ## 2021-01-05
 
 Program's capabilities were extended:
