@@ -67,7 +67,7 @@ There were 10 separate runs, each consisted of 100 episodes and each episode ran
 ![Plot](https://user-images.githubusercontent.com/3889167/103709101-22b51d80-4fb2-11eb-9141-3b6644ed8363.png)
 ![AUC Plot](https://user-images.githubusercontent.com/3889167/103709108-247ee100-4fb2-11eb-9bc1-2a9e6eb3ca7b.png)
 
-There seems to be a slight trend of performance improving with greater number of clauses. It will be interesting put this to test in experiments using more complex generating functions.
+There seems to be a slight trend of performance improving with greater number of clauses. It will be interesting put this to test in experiments using more demanding generating functions.
 
 ### Q function
 
