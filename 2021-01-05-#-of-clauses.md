@@ -64,8 +64,8 @@ All other parameters were the same as in yesterday's experiment (baseline).
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103709101-22b51d80-4fb2-11eb-9141-3b6644ed8363.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103709108-247ee100-4fb2-11eb-9bc1-2a9e6eb3ca7b.png)
+![Plot](https://user-images.githubusercontent.com/3889167/103773317-2933ab80-502b-11eb-9cdb-561e78c7938a.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/103773321-2b960580-502b-11eb-989c-a63315c53a6b.png)
 
 There seems to be a slight trend of performance improving with greater number of clauses. It will be interesting put this to test in experiments using more demanding generating functions.
 
