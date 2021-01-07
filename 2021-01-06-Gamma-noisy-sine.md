@@ -1,5 +1,5 @@
 <details>
-<summary>Experiment parameters:</summary>
+<summary><b>Experiment parameters:</b></summary>
 
 ```
 Episodes: 100
