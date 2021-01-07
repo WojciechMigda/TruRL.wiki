@@ -14,3 +14,9 @@
 [[2021-01-06 # of clauses]] Effect of number of clauses on learning capabilities (`02_two_sines`).
 
 [[2021-01-06 Gamma|2021-01-06 Gamma noisy sine]] Effect of gamma on learning capabilities (`03_noisy_sine`).
+
+[[2021-01-06 # of clauses|2021-01-06 # of clauses noisy sine]] Effect of number of clauses on learning capabilities (`03_noisy_sine`).
+
+[[2021-01-07 Gamma]] Effect of gamma on learning capabilities (`06_noisier_two_sines`).
+
+[[2021-01-07 # of clauses]] Effect of number of clauses on learning capabilities (`06_noisier_two_sines`).
