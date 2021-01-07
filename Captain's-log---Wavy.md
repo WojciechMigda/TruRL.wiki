@@ -1,8 +1,17 @@
+## 2021-01-07
+
+Experiments with `06_noisier_two_sines` were completed.
+
 ## 2021-01-06
 
-Two experimented were completed. Both focused on a two-sine (02_two_sines) function generator. One experiment varied gamma, the other varied the number of clauses.
+Experiments with `03_noisy_sine` were completed. First of the two raports is up 
+[[ [1]|2021-01-06 Gamma noisy sine]].
 
-Two new experiments were started. Both were following the approach excercised in past days, only the function generator used was the noisy sine (03_noisy_sine).
+## 2021-01-06
+
+Two experimented were completed. Both focused on a two-sine (`02_two_sines`) function generator. One experiment varied gamma, the other varied the number of clauses.
+
+Two new experiments were started. Both were following the approach excercised in past days, only the function generator used was the noisy sine (`03_noisy_sine`).
 
 ## 2021-01-05
 
