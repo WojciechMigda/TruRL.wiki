@@ -1,4 +1,6 @@
-### Experiment parameters:
+<details>
+<summary><b>Experiment parameters:</b></summary>
+
 ```
 Episodes: 100
 max_episode_steps: 200
@@ -59,6 +61,8 @@ TsetliniClassifierBitwise({
     })
 Gym: <TimeLimit<WavyMarketEnv, Actions=[<Actions.HOLD: 0>, <Actions.BUY100: 1>, <Actions.SELL100: 2>]>>
 ```
+</details>
+
 Four values of C were evaluated: 6400, 3200 (from gamma experiment), 1600, and 800.
 
 All other parameters were the same as in the baseline experiment.
