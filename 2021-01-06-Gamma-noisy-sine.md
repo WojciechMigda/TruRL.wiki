@@ -1,4 +1,6 @@
-### Experiment parameters:
+<details>
+<summary>Experiment parameters:</summary>
+
 ```
 Episodes: 100
 max_episode_steps: 200
@@ -57,6 +59,8 @@ TsetliniClassifierBitwise({
     })
 Gym: <TimeLimit<WavyMarketEnv, gen_fn=03_noisy_sine Actions=[<Actions.HOLD: 0>, <Actions.BUY100: 1>, <Actions.SELL100: 2>]>>
 ```
+
+</details>
 Three values of gamma were evaluated: 0.70, 0.80, and 0.90.
 
 All other parameters were the same as in the baseline experiment.
