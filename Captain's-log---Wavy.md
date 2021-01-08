@@ -1,3 +1,13 @@
+## 2021-01-08
+
+Support for `07_klines` generating functions was added.
+
+Support for _log_ret_ range control from CLI was added.
+
+`WavyEnv` feed code was refactored. Includes reset of the feed upon start of each episode.
+
+Initial 1m klines experiments were launched.
+
 ## 2021-01-07
 
 Experiments with `06_noisier_two_sines` were completed.
