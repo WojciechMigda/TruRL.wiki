@@ -67,10 +67,10 @@ All other parameters were the same as in the baseline experiment.
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103924624-996b2b80-5116-11eb-9a68-e8141fefea8b.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103924639-9c661c00-5116-11eb-98db-863a5f9812c8.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104103407-373f3180-52a2-11eb-8316-b8074caf0930.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104103409-3908f500-52a2-11eb-97a7-fc0e6900b99f.png)
 
-There is a noticeable trend in performance vs. number of clauses, even more pronounced than in the earlier noisy function experiment [[ [1]|2021-01-06 # of clauses noisy sine]]. Largest evaluated C=6400 is the leader.
+There is a noticeable trend in performance vs. number of clauses, even more pronounced than in the earlier noisy function experiment [[ [1]|2021-01-06 # of clauses noisy sine]]. Largest evaluated C=6400 is the winner.
 
 ### Q function
 
