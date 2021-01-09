@@ -67,8 +67,8 @@ All other parameters were the same as in the baseline experiment.
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103920780-fca68f00-5111-11eb-99e8-afba51481f5f.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103920794-ff08e900-5111-11eb-8502-b5c99cf49fc5.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104103317-b1bb8180-52a1-11eb-8602-8c7b5f622b17.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104103319-b41ddb80-52a1-11eb-9970-13ba6e8abfe3.png)
 
 There is a noticeable trend in performance vs. number of clauses.
 
