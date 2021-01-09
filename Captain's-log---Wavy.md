@@ -1,5 +1,9 @@
 ## 2021-01-09
 
+Add control over Q range used for digitization in `WavyModel`.
+
+## 2021-01-09
+
 Support for passing transaction fees from CLI was added.
 
 Two new actions were added (`70`).
