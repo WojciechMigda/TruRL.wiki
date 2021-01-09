@@ -1,4 +1,6 @@
-### Short experiment parameters:
+<details>
+<summary><b>Short experiment parameters:</b></summary>
+
 ```
 Episodes: 100
 max_episode_steps: 200
@@ -57,6 +59,7 @@ TsetliniClassifierBitwise({
     })
 Gym: <TimeLimit<WavyMarketEnv, Actions=[<Actions.HOLD: 0>, <Actions.BUY100: 1>, <Actions.SELL100: 2>]>>
 ```
+</details>
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
 Notable parameters:
@@ -70,12 +73,12 @@ Notable parameters:
 Compared to the short experiment there was just a single run, but it was 10x longer (1000 episodes). All other parameters were the same.
 
 ### Short experiment
-![Plot](https://user-images.githubusercontent.com/3889167/103569899-6af81100-4ec8-11eb-9c9c-851de509a90c.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103569905-6df30180-4ec8-11eb-9ffe-7cc7f9764fdd.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104102676-42905e00-529e-11eb-9c31-bfeef5d86589.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104102678-445a2180-529e-11eb-8900-4e242030043d.png)
 
 The first plot shows model's performance maximising returns. Average reward rises quickly and then keeps steady level.
 
-The second plot shows AUC for the first one. The final cumulative reward is 14321.2 .
+The second plot shows AUC for the first one. The final cumulative reward is 14371.0 .
 
 ### Plotting scripts
 `wavy_first.py`
@@ -215,7 +218,7 @@ if __name__ == '__main__':
 
 The short experiment had only 100 episodes for each run. For comparison, cartpole experiments had 1000 episodes. The long experiment was conducted to assess whether stability of the model will be maintained for 1000 episodes.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103569920-751a0f80-4ec8-11eb-8502-334de7adf561.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104102679-458b4e80-529e-11eb-8f5f-9a0723b0e39f.png)
 
 Plot above confirms the hypothesis. Reward values are stable over time.
 
