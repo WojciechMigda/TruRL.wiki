@@ -69,10 +69,10 @@ All other parameters were the same as in the baseline experiment.
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103780955-fc38c600-5035-11eb-8db6-3923a71acf8f.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103780960-fe028980-5035-11eb-87c9-d94cb58f4b25.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104103187-14f8e400-52a1-11eb-9162-e64173e18591.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104103189-16c2a780-52a1-11eb-8bdd-40e91de0b716.png)
 
-There is a noticeable trend in performance vs. number of clauses. Obviously, two sine function has much longer cycle, hence, there are more patterns exposed to the model compared to simple sine function.
+There is a noticeable trend in performance vs. number of clauses (C=6400 wins). Obviously, two sine function has much longer cycle, hence, there are more patterns exposed to the model compared to simple sine function.
 
 It will be interesting to observe the numbers with noisy functions.
 
