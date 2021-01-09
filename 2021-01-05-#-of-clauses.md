@@ -1,4 +1,5 @@
-### Experiment parameters:
+<details>
+<summary><b>Experiment parameters:</b></summary>
 ```
 Episodes: 100
 max_episode_steps: 200
@@ -57,6 +58,7 @@ TsetliniClassifierBitwise({
     })
 Gym: <TimeLimit<WavyMarketEnv, Actions=[<Actions.HOLD: 0>, <Actions.BUY100: 1>, <Actions.SELL100: 2>]>>
 ```
+</details>
 
 Three values of C were evaluated: 3200 (from yesterday's experiment), 1600, and 800.
 
@@ -64,8 +66,8 @@ All other parameters were the same as in yesterday's experiment (baseline).
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103773317-2933ab80-502b-11eb-9cdb-561e78c7938a.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103773321-2b960580-502b-11eb-989c-a63315c53a6b.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104102996-0100b280-52a0-11eb-9a77-cab247723dd3.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104102997-02ca7600-52a0-11eb-9f7e-803066a46e71.png)
 
 There seems to be a slight trend of performance improving with greater number of clauses. It will be interesting put this to test in experiments using more demanding generating functions.
 
