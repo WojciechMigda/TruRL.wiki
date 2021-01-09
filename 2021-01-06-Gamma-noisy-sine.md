@@ -67,8 +67,8 @@ All other parameters were the same as in the baseline experiment.
 
 There were 10 separate runs, each consisted of 100 episodes and each episode ran for 200 steps.
 
-![Plot](https://user-images.githubusercontent.com/3889167/103830409-73447d80-507b-11eb-8060-a3723b0131c7.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/103830443-750e4100-507b-11eb-81fd-d42bbeaf8d8f.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104103258-699c5f00-52a1-11eb-83b5-826a031a423f.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104103261-6b662280-52a1-11eb-99f7-30b8de35e19c.png)
 
 Each tested gamma value displayed very similar learning performance. Differences are practically none.
 
