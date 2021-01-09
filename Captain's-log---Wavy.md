@@ -1,3 +1,13 @@
+## 2021-01-09
+
+Support for passing transaction fees from CLI was added.
+
+Two new actions were added (`70`).
+
+Proper parsing of nul-separated arguments to Wavy function was added.
+
+Fixed string-to-number conversion in `run_csv.py` .
+
 ## 2021-01-08
 
 Support for `07_klines` generating functions was added.
