@@ -1,0 +1,70 @@
+Przebiegi czasowe
+=================
+
+Poniżej zebrane są parametry przebiegów dla różnych szerokości okna zebrane z użyciem ``run_klines_info.py``.
+
+``../run_klines_info.py -w <okno> <plik>``
+
+Statystytki dotyczą log ret dla punktów odległych o podaną szerokość okna, przeliczanych wzdłuż całej długości przebiegu.
+
+``Binance_BTCUSDT_1m_1597190400000-1598227200000.json``
+
+17281 punktów
+
+Okno 30
+-------
+```
+Min logret: -0.02709
+Max logret: +0.02542
+Mean logret: 0.00004
+Median logret: -0.00003
+STD   (68.3%) logret: 0.00308
+STDx2 (95.4%) logret: 0.00616
+STDx3 (99.7%) logret: 0.00924
+```
+
+Dla okna 30 widać, że większość log ret nie przekracza 1%. Średnia i mediana są równe praktycznie 0.
+
+Okno 60
+-------
+```
+Min logret: -0.03289
+Max logret: +0.02483
+Mean logret: 0.00009
+Median logret: 0.00001
+STD   (68.3%) logret: 0.00420
+STDx2 (95.4%) logret: 0.00840
+STDx3 (99.7%) logret: 0.01260
+```
+
+Okno 120
+-------
+```
+Min logret: -0.03155
+Max logret: +0.03171
+Mean logret: 0.00018
+Median logret: 0.00003
+STD   (68.3%) logret: 0.00570
+STDx2 (95.4%) logret: 0.01141
+STDx3 (99.7%) logret: 0.01711
+```
+
+Okno 150
+-------
+```
+Min logret: -0.03116
+Max logret: +0.04685
+Mean logret: 0.00023
+Median logret: 0.00009
+STD   (68.3%) logret: 0.00642
+STDx2 (95.4%) logret: 0.01283
+STDx3 (99.7%) logret: 0.01925
+```
+
+
+Faza Pierwsza
+=============
+
+Na początek trzeba zbadać jak zachowuje się model przy zerowej prowizji.
+
+Robocze dane to jednominutowe klines. Wyjściowa szerokość okna to 30 punktów log ret.
