@@ -61,16 +61,19 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines Actions=[<Actions.HOLD: 0>, <Act
 ```
 </details>
 
-Wartości _gamma_ wzięte pod uwagę: 0.7, 0.9.
+Wartości _gamma_ wzięte pod uwagę: 0.7, 0.8, 0.9.
 
 Wykonano 10 powtórzeń, po 100 epizodów, każdy epizod po 200 kroków.
 
-![Plot](https://user-images.githubusercontent.com/3889167/104135415-99766000-5390-11eb-89a4-04087c6a15b9.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/104136074-4acac500-5394-11eb-85a8-76e33b5b4dad.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104136316-9893fd00-5395-11eb-83d3-2b5f3d26ab48.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104136318-99c52a00-5395-11eb-9f93-46979d0f41d1.png)
 
-Okazuje się, że gamma równa 0.9 dała o połowę lepszą kumulowaną nagrodę względem wartości 0.7.
+Wykres AUC sugeruje, że gamma równa 0.9 dała o połowę lepszą kumulowaną nagrodę względem wartości 0.7 i 0.8.
 
-Do sprawdzenia: 0.8, 0.95, 0.99 .
+Z drugiej strony, wariancja przebiegów jest spora i obserwowane wysforowanie się przebiegu dla 0.9 może być tylko efektem przypadku.
+Wypadałoby zweryfikować te obserwacje powtarzając eksperyment dla większej liczby epizodów.
+
+Do sprawdzenia: 0.95, 0.99 .
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-10_klines_1m`
