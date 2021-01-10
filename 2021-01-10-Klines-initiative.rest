@@ -68,3 +68,23 @@ Faza Pierwsza
 Na początek trzeba zbadać jak zachowuje się model przy zerowej prowizji.
 
 Robocze dane to jednominutowe klines. Wyjściowa szerokość okna to 30 punktów log ret.
+
+Wyjściowe parametry:
+ * ``--max-episode-steps 200`` 200 kroków na epizod
+ * ``--max-episodes 100`` 100 epizodów
+ * ``-T 10000`` granulacja interfejsu regresora
+ * ``-C 3200`` 3200 klauzul
+ * ``--memory-capacity 100000`` 100k pojemności pamięci
+ * ``--gamma 0.7`` RL gamma 0.7
+ * ``--log-ret-range -0.02 +0.02`` zakres obcinania log_ret przy dygityzacji
+ * ``--txn-fees 0 0`` zerowe prowizje
+ * ``--Q-range -5 +5`` zakres wartości funkcji Q mapowany na interfejs regresora
+ * ``--window-size 30`` 30 punktów log ret w oknie
+
+Początkowa eksploracja uwzględnia:
+ * zmiana ``Q-range``
+ * zmiana ``gamma``
+ * zmiana liczby klauzul
+ * zmiana liczby epizodów
+ * zmiana liczby kroków w epizodzie
+ * zmiana szerokości okna
