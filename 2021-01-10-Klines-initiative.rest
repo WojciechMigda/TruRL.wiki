@@ -3,7 +3,7 @@ Przebiegi czasowe
 
 Poniżej zebrane są parametry przebiegów dla różnych szerokości okna zebrane z użyciem ``run_klines_info.py``.
 
-``../run_klines_info.py -w <okno> <plik>``
+``./run_klines_info.py -w <okno> <plik>``
 
 Statystytki dotyczą log ret dla punktów odległych o podaną szerokość okna, przeliczanych wzdłuż całej długości przebiegu.
 
@@ -14,24 +14,28 @@ Statystytki dotyczą log ret dla punktów odległych o podaną szerokość okna,
 Okno 30
 -------
 ```
+Total span %: +2.60%
+Total span logret: +0.02564
 Min logret: -0.02709
 Max logret: +0.02542
-Mean logret: 0.00004
-Median logret: -0.00003
+Mean logret: 0.00004100
+Median logret: -0.00002698
 STD   (68.3%) logret: 0.00308
 STDx2 (95.4%) logret: 0.00616
 STDx3 (99.7%) logret: 0.00924
 ```
 
-Dla okna 30 widać, że większość log ret nie przekracza 1%. Średnia i mediana są równe praktycznie 0.
+Dla okna 30 widać, że większość log ret nie przekracza 1%. Średnia i mediana są bliskie zera. Niestety, jest trend +2.6% .
 
 Okno 60
 -------
 ```
+Total span %: +2.75%
+Total span logret: +0.02716
 Min logret: -0.03289
 Max logret: +0.02483
-Mean logret: 0.00009
-Median logret: 0.00001
+Mean logret: 0.00008795
+Median logret: 0.00000681
 STD   (68.3%) logret: 0.00420
 STDx2 (95.4%) logret: 0.00840
 STDx3 (99.7%) logret: 0.01260
@@ -40,10 +44,12 @@ STDx3 (99.7%) logret: 0.01260
 Okno 120
 -------
 ```
+Total span %: +2.57%
+Total span logret: +0.02540
 Min logret: -0.03155
 Max logret: +0.03171
-Mean logret: 0.00018
-Median logret: 0.00003
+Mean logret: 0.00017620
+Median logret: 0.00002664
 STD   (68.3%) logret: 0.00570
 STDx2 (95.4%) logret: 0.01141
 STDx3 (99.7%) logret: 0.01711
@@ -52,10 +58,12 @@ STDx3 (99.7%) logret: 0.01711
 Okno 150
 -------
 ```
+Total span %: +3.40%
+Total span logret: +0.03345
 Min logret: -0.03116
 Max logret: +0.04685
-Mean logret: 0.00023
-Median logret: 0.00009
+Mean logret: 0.00023372
+Median logret: 0.00009299
 STD   (68.3%) logret: 0.00642
 STDx2 (95.4%) logret: 0.01283
 STDx3 (99.7%) logret: 0.01925
