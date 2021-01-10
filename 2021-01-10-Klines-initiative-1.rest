@@ -96,3 +96,13 @@ Początkowa eksploracja uwzględnia:
  * zmiana liczby epizodów
  * zmiana liczby kroków w epizodzie
  * zmiana szerokości okna
+
+Pytania jak do tej pory:
+ * czy wydłużyć liczbę kroków i liczbę epizodów ze względu na wariancję przebiegów?
+ * czy zastąpić użyty przebieg czasowy takim, który nie ma obciążenia?
+ * użycie łagodniejszych akcji,
+ * co z kwantyfikacją ryzyka za pomocą akcji?
+
+Pytania na dalszą przyszłość:
+ * wprowadzenie prowizji, symetrycznej i niesymetrycznej,
+ * dodanie informacji o spreadzie,
