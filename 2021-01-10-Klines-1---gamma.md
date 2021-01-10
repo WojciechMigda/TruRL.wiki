@@ -66,7 +66,7 @@ Wartości _gamma_ wzięte pod uwagę: 0.7, 0.9.
 Wykonano 10 powtórzeń, po 100 epizodów, każdy epizod po 200 kroków.
 
 ![Plot](https://user-images.githubusercontent.com/3889167/104135415-99766000-5390-11eb-89a4-04087c6a15b9.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/104135416-9b402380-5390-11eb-9539-daf63a1523a2.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104136074-4acac500-5394-11eb-85a8-76e33b5b4dad.png)
 
 Okazuje się, że gamma równa 0.9 dała o połowę lepszą kumulowaną nagrodę względem wartości 0.7.
 
