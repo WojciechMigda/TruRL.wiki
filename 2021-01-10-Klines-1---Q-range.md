@@ -72,7 +72,7 @@ Dla najszerszego zakresu (50) nie widać, żeby model czegoś się uczył. Znacz
 
 Do sprawdzenia: 2, 3, 6.
 
-### Data
-Location: `/experiments/2021-01-10_klines_1m`
+### Dane
+Lokalizacja: `/experiments/2021-01-10_klines_1m`
 
-Scripts are versioned in the folder above.
+Użyte skrypty są wersjonowane w katalogu powyżej.
