@@ -65,8 +65,8 @@ Zakresy funkcji Q wzięte pod uwagę: [-4, +4], [-5, +5], [-50, +50].
 
 Wykonano 10 powtórzeń, po 100 epizodów, każdy epizod po 200 kroków.
 
-![Plot](https://user-images.githubusercontent.com/3889167/104135074-f91f3c00-538d-11eb-82c7-0edeff97b11f.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/104135076-fb819600-538d-11eb-93ee-1198494aa9f8.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104136025-e27be380-5393-11eb-888a-5960a261e015.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104136027-e445a700-5393-11eb-8290-701a1d371115.png)
 
 Dla najszerszego zakresu (50) nie widać, żeby model czegoś się uczył. Znaczna poprawa nastąpiła dla Q +/-5, jeszcze większa dla +/-4.
 
