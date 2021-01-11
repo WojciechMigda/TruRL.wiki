@@ -61,19 +61,21 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines Actions=[<Actions.HOLD: 0>, <Act
 ```
 </details>
 
-Wartości _gamma_ wzięte pod uwagę: 0.7, 0.8, 0.9.
+Wartości _gamma_ wzięte pod uwagę: 0.70, 0.80, 0.90, 0.95.
 
 Wykonano 10 powtórzeń, po 100 epizodów, każdy epizod po 200 kroków.
 
-![Plot](https://user-images.githubusercontent.com/3889167/104136316-9893fd00-5395-11eb-83d3-2b5f3d26ab48.png)
-![AUC Plot](https://user-images.githubusercontent.com/3889167/104136318-99c52a00-5395-11eb-9f93-46979d0f41d1.png)
+![Plot](https://user-images.githubusercontent.com/3889167/104217285-810f4f80-543b-11eb-8b1d-d159338bf5cb.png)
+![AUC Plot](https://user-images.githubusercontent.com/3889167/104217300-853b6d00-543b-11eb-8400-7cfcbeadfca4.png)
 
-Wykres AUC sugeruje, że gamma równa 0.9 dała o połowę lepszą kumulowaną nagrodę względem wartości 0.7 i 0.8.
+Wykres AUC sugeruje, że gamma równa 0.90 dała o połowę lepszą kumulowaną nagrodę względem wartości 0.70 i 0.80.
 
-Z drugiej strony, wariancja przebiegów jest spora i obserwowane wysforowanie się przebiegu dla 0.9 może być tylko efektem przypadku.
+Z drugiej strony, wariancja przebiegów jest spora i obserwowane wysforowanie się przebiegu dla 0.90 może być tylko efektem przypadku.
 Wypadałoby zweryfikować te obserwacje powtarzając eksperyment dla większej liczby epizodów.
 
-Do sprawdzenia: 0.95, 0.99 .
+Po dodaniu eksperymentu z gamma=0.95 chyba można jednak stwierdzić, że mam do czynienia z trendem.
+
+Do sprawdzenia: 0.99 .
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-10_klines_1m`
