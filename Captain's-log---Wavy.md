@@ -1,3 +1,20 @@
+## 2021-01-12
+
+Co wiem do tej pory:
+ * właściwie wszystkie eksperymenty `07_klines` zrobione do tej pory są do powtórzenia,
+ * wysiłki skupiają dążą do wyjaśnienia co zmienić żeby samouczenie było stabilne,
+
+Obserwacje poczynione do tej pory:
+ * jest duży rozrzut w wynikach samouczenia dla pojedynczych uruchomień,
+ * widać na pewno poprawę przy zawężaniu roboczego zakresu wartości funkcji Q, nawet gdy wartości używane do trenowania regresora muszą być przycinane (patrz eksperyment z zakresem [-0.5, 0.5]. Zawężanie roboczego zakresu Q to większa gęstość dyskretnych wartości w domenie interfejsu regresora.
+ * użycie innej loss function daje niewielką poprawę, wciąż daleko od tego co daje zmiana roboczego zakresu wartości funkcji Q,
+
+Najbliższe plany:
+ * zwiększenie wartości parametru `Threshold`, większa gęstość dyskretnych wartości w domenie interfejsu regresora - co to zmieni?
+ * użycie Box-Muller w regresorze, jeśli źródłem obserwowanych problemów jest niski gradient przy małych wartościach błędu, to może próbkowanie w ten sposób jest właściwym rozwiązaniem?
+
+-----
+
 ## 2021-01-09
 
 Add control over Q range used for digitization in `WavyModel`.
