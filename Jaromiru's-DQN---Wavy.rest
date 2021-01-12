@@ -45,3 +45,7 @@ Experiments
 [[2021-01-11 Klines 1 - window]]
 
 -----
+
+[[2021-01-12 Klines 1 - loss function test]]
+
+[[2021-01-12 Klines 1 - Q function range test]]
