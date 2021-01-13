@@ -83,6 +83,8 @@ mean = 4.6673995
 
 Jak widać, niestety mimo że można mówić o pewnej poprawie, to cały czas mamy do czynienia z dużym rozrzutem.
 
+![Box Plot](https://user-images.githubusercontent.com/3889167/104513967-c5901c00-55f0-11eb-996e-6a55c8689a30.png)
+
 ### Dane
 Lokalizacja: `/experiments/2021-01-12_klines_loss_fn`
 
