@@ -61,6 +61,8 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines Actions=[<Actions.HOLD: 0>, <Act
 ```
 </details>
 
+**Q=±5, T=10k**
+
 Celem tego eksperymentu było uzyskanie wglądu na ile zmiana loss function może poprawić stabilność samouczenia.
 
 Wyjściowy eksperyment to log #2 z [[2021-01-10 Klines initiative 1]].
