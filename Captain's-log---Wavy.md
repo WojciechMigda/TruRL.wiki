@@ -1,3 +1,11 @@
+## 2021-01-14
+
+Ustalenia do tej pory:
+ * Box-Muller nie pomogło, ale trzeba spróbować z mniejszym _specificity_, [[2021-01-13 Klines 1 - Box-Muller fiasco]]
+ * zwiększenie Threshold nie pomogło, [[2021-01-13 Klines 1 - Threshold + Loss fn test]]
+ * loss function MAE i L1+2(0.5) też nie pomogło, [[2021-01-12 Klines 1 - loss function test]]
+ * jedyny dobry trop to _specificity_, aktualizacja wkrótce...
+
 ## 2021-01-12
 
 Co wiem do tej pory:
