@@ -63,7 +63,7 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines Actions=[<Actions.HOLD: 0>, <Act
 
 Celem tego eksperymentu jest dodanie wyników dla nowych definicji zakresów funkcji Q na interfejsie regresora, oraz wizualizacja.
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104511114-8b248000-55ec-11eb-82dd-5d2f8d051394.png)
+![Box Plot](https://user-images.githubusercontent.com/3889167/104651568-1d458a80-56b8-11eb-915e-c53df9561901.png)
 
 Widać, że zmniejszanie zakresu poprawia średni wynik, jednak dalej mamy do czynienia ze sporą wariancją.
 
