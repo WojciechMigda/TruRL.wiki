@@ -1,3 +1,30 @@
+## 2021-01-15
+
+Spływają wyniki dla _specificity_. Mały przegląd:
+
+T=10k Q=±0.5     s=4.0 ✅ s=8.0 ❌ s=16.0 ❌
+
+T=10k Q=±5.0     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=32k Q=±0.5     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=32k Q=±5.0     s=4.0 ❌ s=8.0 ❌ s=16.0 ❌
+
+T=100k Q±0.5     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=100k Q±5.0     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+## 2021-01-15
+
+Kolejne pomysły:
+ * podwoić NEPOCHS,
+ * podwoić BATCH size,
+
+TODO:
+ * dodać kategorie do logowania,
+ * dodać możliwość zapamiętania modelu,
+ * tryb walidacji modelu.
+
 ## 2021-01-14
 
 Ustalenia do tej pory:
