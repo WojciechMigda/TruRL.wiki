@@ -57,3 +57,5 @@ Experiments
 [[2021-01-14 Klines 1 - specificity]] **SURVEY**
 
 [[2021-01-16 Klines 1 - BATCH SIZE and NEPOCHS]]
+
+[[2021-01-16 Klines 1 - random walk]]
