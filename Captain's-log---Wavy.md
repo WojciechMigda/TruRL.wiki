@@ -1,5 +1,14 @@
 ## 2021-01-17
 
+Zagadka niestabilności samouczenia i rozrzutu wyników wyjaśniona: [[2021-01-16 Klines 1 - random walk]].
+
+Najbliższy plan: dodanie funkcjonalności walidacji Agenta na dodatkowym przebiegu czasowym.
+
+Z innych wieści:
+ * aplikacja została rozszerzona o możliwość przekazania LAMBDA, wartości _seed_ dla Agenta, oraz kontroli poziomu logowania dla zdefiniowanych kategorii logów.
+
+## 2021-01-16
+
 Zakończyły się dwa eksperymenty sprawdzające wpływ podwojenia parametrów _BATCH SIZE_ oraz _NEPOCHS_. Raport wkrótce.
 
 W kolejce są dwa nowe eksperymenty jak będzie wyglądała stabilność samouczenia:
