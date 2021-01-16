@@ -62,11 +62,19 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines (../../experiments/klines/Binanc
 ```
 </details>
 
-Celem eksperymentu było sprawdzenie wpływu _specificity_ na stabilność samouczenia. Eksperyment wykonano przy Threshold=100k i roboczym zakresie Q=[-0.5, 0.5].
+Celem eksperymentu było sprawdzenie wpływu _specificity_ na stabilność samouczenia. Eksperyment wykonano przy trzech wartościach Threshold={10k, 32k, 100k} i roboczym zakresie Q=[-0.5, 0.5] lub Q=[-5, 5].
 
-Pierwsze wyniki pokazują poprawę stabilności.
+![Box Plot](https://user-images.githubusercontent.com/3889167/104815369-5b57c100-5814-11eb-86da-0045839c5255.png)
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104651325-c8097900-56b7-11eb-8460-29d8a7de3da6.png)
+Wnioski:
+ * użycie większego roboczego zakresu wartości funkcji Q nie poprawia samouczenia ani dla T=10k ani T=100k,
+ * w każdym eksperymencie obserwowano duży rozrzut skumulowanej nagrody,
+ * najlepiej wypadł eksperyment z T=10k, Q=[-0.5, +0.5], s=8.0,
+ * dla zakresu Q=[-0.5, +0.5] dla każdego T wydaje się, że s=8 wypadło lepiej od innych wartości _specificity_,
+
+**Pomysły na przyszłość:**
+ * przeprowadzić eksperyment z włączonym próbkowaniem Box-Muller, ale dla wysokiego _specificity_. 16 stycznia powinien wystartować eksperyment z s=50,
+ * skoro ani T=32k, ani T=100k nie przyniosło poprawy względem T=10k, to może spróbować z mniejszym Threshold?
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-14_klines_1m_specificity`
