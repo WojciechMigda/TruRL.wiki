@@ -1,3 +1,36 @@
+## 2021-01-17
+
+Zakończyły się dwa eksperymenty sprawdzające wpływ podwojenia parametrów _BATCH SIZE_ oraz _NEPOCHS_. Raport wkrótce.
+
+W kolejce są dwa nowe eksperymenty jak będzie wyglądała stabilność samouczenia:
+ * dla liczby kroków=480 i liczby epizodów=200,
+ * dla s=50 przy włączonym próbkowaniu Box-Muller,
+
+Pomysły do zweryfikowania na istniejących danych:
+ * na ile wpływ na obserwowany rozrzut ma branie pod uwagę początkowych wartości nagrody, z etapu kiedy model dopiero się uczy.
+
+Development:
+ * kontrola poziomu logowania w aplikacji dla poszczególnych modułów, jako rozszerzenie poziomów globalnych.
+
+## 2021-01-16
+
+Zakończyły się zaplanowane eksperymenty przeglądu _specificity_. Wyniki są zebrane [[tutaj|2021-01-14 Klines 1 - specificity]].
+Status wykonania:
+
+T=10k Q=±0.5     s=4.0 ✅ **s=8.0** ✅ s=16.0 ✅
+
+T=10k Q=±5.0     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=32k Q=±0.5     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=32k Q=±5.0     s=4.0 ❌ s=8.0 ❌ s=16.0 ❌
+
+T=100k Q±0.5     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+T=100k Q±5.0     s=4.0 ✅ s=8.0 ✅ s=16.0 ✅
+
+
+
 ## 2021-01-15
 
 Spływają wyniki dla _specificity_. Mały przegląd:
