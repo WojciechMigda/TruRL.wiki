@@ -50,7 +50,7 @@ Experiments
 
 [[2021-01-12 Klines 1 - Q function range test]]
 
-[[2021-01-13 Klines 1 - Box-Muller fiasco]]
+[[2021-01-13 Klines 1 - Box-Muller fiasco]] Q=±5, T=10k
 
 [[2021-01-13 Klines 1 - Threshold + Loss fn test]]
 
