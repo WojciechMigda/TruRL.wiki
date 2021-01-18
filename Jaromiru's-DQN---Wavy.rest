@@ -59,3 +59,5 @@ Experiments
 [[2021-01-16 Klines 1 - BATCH SIZE and NEPOCHS]]
 
 [[2021-01-16 Klines 1 - random walk]]
+
+[[2021-01-18 Klines 1 - Threshold]] Q=±0.5 T={5k, 8k, 10k, 32k, 100k}
