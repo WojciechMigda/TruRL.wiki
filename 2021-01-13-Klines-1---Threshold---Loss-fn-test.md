@@ -63,7 +63,7 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines Actions=[<Actions.HOLD: 0>, <Act
 
 Celem eksperymentu było sprawdzenie na ile zwiększenie parametru Threshold, a więc też gęstości dyskretnych punktów na interfejsie regresora, może pomóc w stabilizacji samouczenia.
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104514316-536c0700-55f1-11eb-9131-6a26819d6c7b.png)
+![Box Plot](https://user-images.githubusercontent.com/3889167/104960799-3f4f4d80-59d5-11eb-9954-c6826a4a632d.png)
 
 Ze zwiększeniem wiążą się trzy obserwacje:
  * średnia nagroda spadła,
