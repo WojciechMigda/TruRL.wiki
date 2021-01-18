@@ -67,14 +67,12 @@ Celem eksperymentu było sprawdzenie jak na jakość samouczenia wpłynie podwy�
 
 Bazowy eksperyment to T=10k, Q=[-0.5, +0.5], s=8 z [[tego przeglądu|2021-01-14 Klines 1 - specificity]].
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104816604-9100a800-581c-11eb-84dc-028445bb5443.png)
+![Box Plot](https://user-images.githubusercontent.com/3889167/104959871-70c71980-59d3-11eb-85e7-4319c002cdce.png)
 
 Obserwacje:
  * samo zwiększenie BATCH SIZE nie dało znaczących korzyści, poza tym że mediana jest sporo wyższa niż w wyjściowym eksperymencie,
  * zwiększenie liczby epok polepszyło średni wynik, zarówno względem bazowego eksperymentu jak i jego wersji z s=4.0. Względem bazowego eksperymentu obniżył się rozrzut, który jest porównywalny z wersją s=4.0,
- * eksperyment z większą liczbą epok pobił też rekord jeśli chodzi o najsłabszy wynik, który w jego przypadku nie spadł poniżej 16.6,
-
-Dalsze zwiększanie liczby epok wygląda obiecująco.
+ * eksperyment z liczbą epok 40 pobił też rekord jeśli chodzi o najsłabszy wynik, który w jego przypadku nie spadł poniżej 16.6,
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-16_klines_1m_BATCH_NEPOCHS`
