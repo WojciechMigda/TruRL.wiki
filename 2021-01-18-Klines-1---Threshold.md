@@ -67,11 +67,9 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines (../../experiments/klines/Binanc
 
 Celem eksperymentu było porównanie jakości samouczenia dla różnych wartości _Threshold_. Wcześniejszy [[eksperyment|2021-01-13 Klines 1 - Threshold + Loss fn test]] był przeprowadzony dla innego zakresu roboczego funkcji Q.
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104961614-fb5d4800-59d6-11eb-99b3-b7bcf4bd1b9f.png)
+![Box Plot](https://user-images.githubusercontent.com/3889167/105086067-f9f45400-5a98-11eb-8735-4b4528d753de.png)
 
 Wydaje się, że T=10k wypada najlepiej.
-
-Ewentualnie do sprawdzenia T={12k, 16k, 20k}.
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-18_klines_1m_Threshold`
