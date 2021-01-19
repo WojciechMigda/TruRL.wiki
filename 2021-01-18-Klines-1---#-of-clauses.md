@@ -67,11 +67,9 @@ Gym: <TimeLimit<WavyMarketEnv, gen_fn=07_klines (../../experiments/klines/Binanc
 
 Celem eksperymentu było sprawdzenie jak samouczenie będzie się zachowywać dla innych liczb klauzul.
 
-![Box Plot](https://user-images.githubusercontent.com/3889167/104970181-e5598280-59ea-11eb-8fc1-12e24c302d34.png)
+![Box Plot](https://user-images.githubusercontent.com/3889167/105085886-b4d02200-5a98-11eb-89ac-c8252a757c97.png)
 
 Najważniejsza obserwacja - większa liczba klauzul pogarsza wynik samouczenia.
-
-Do sprawdzenia: mniejsze wartości parametru `C`.
 
 ### Dane
 Lokalizacja: `/experiments/2021-01-18_klines_1m_C`
