@@ -64,4 +64,4 @@ Experiments
 
 [[2021-01-18 Klines 1 - Box-Muller revisited]] Q±0.5, large *specificity*
 
-[[2021-01-18 Klines 1 - # of clauses]] Q=±0.5 C={3200, 6400, 12800}
+[[2021-01-18 Klines 1 - # of clauses]] Q=±0.5 C={1600, 2400, 3200, 6400, 12800}
