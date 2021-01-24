@@ -1,3 +1,8 @@
+## 2021-01-24
+
+Aplikacja potrafi robić walidację modelu na przekazanym przebiegu czasowym. Próbne eksperymenty pokazują, że modele nie uczą
+się w przewidywalny sposób.
+
 ## 2021-01-17
 
 Zagadka niestabilności samouczenia i rozrzutu wyników wyjaśniona: [[2021-01-16 Klines 1 - random walk]].
