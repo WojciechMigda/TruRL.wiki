@@ -1,3 +1,11 @@
+## 2021-06-26
+
+Jak robić walidację? Na przykład dodając do wywołania:
+```
+  --validate-klines 15789 ../../experiments/klines/Binance_BTCUSDT_1m_1597278060000-1598227200000.json \
+  --validate-klines 206189 ../../experiments/klines/Binance_BTCUSDT_1m_1557792000000-1570233600000.json \
+```
+
 ## 2021-01-24
 
 Aplikacja potrafi robić walidację modelu na przekazanym przebiegu czasowym. Próbne eksperymenty pokazują, że modele nie uczą
