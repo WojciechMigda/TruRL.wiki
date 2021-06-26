@@ -1,5 +1,12 @@
 ## 2021-06-26
 
+W ramach przygotowania do eksperymentów ze `stride` ściąga z wykonywania analizy przebiegów CSV:
+```
+./run_klines_info.py -w 150 ../../../Kanomalia-experiments/klines/bina/Binance_BTCUSDT_1m_Y2021.csv.bz2
+```
+
+## 2021-06-26
+
 Jak robić walidację? Na przykład dodając do wywołania:
 ```
   --validate-klines 15789 ../../experiments/klines/Binance_BTCUSDT_1m_1597278060000-1598227200000.json \
