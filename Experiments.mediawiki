@@ -2,4 +2,6 @@
 
 [[Jaromiru's DQN - Wavy]]
 
+[[Jaromiru's DQN - VBS]]
+
 [[Spadochrony]]
