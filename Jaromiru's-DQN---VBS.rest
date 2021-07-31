@@ -74,3 +74,38 @@ Dwa kontrolne uruchomienia po wprowadzeniu poprawek clanga dla C=30 i C=32 nie w
 Quote currency ticks with feed algo_ver=2  (4)
 ----------------------------------------------
 
+Tylko 4 uruchomienia.
+
+* C=3200, 320, oraz 32.
+* C=32 w wariancie z oknem w=25
+
+Żaden wynik nie jest warty uwagi.
+
+Powtórzyłem też uruchomienie dla C=3200 po wprowadzonym poprawkach clanga, ale nie zmieniło to wyników walidacji.
+
+Quote currency ticks (2) + CLANG
+--------------------------------
+
+Powtórzone eksperymenty:
+
+* C=3200, 1600, 800, 400, 200, 100, 50, 32,
+* episode_falling_ratio=0.8,
+* ACTIONS=HOLD, BUY70, SELL70,
+
+Obserwacje:
+
+* zniknął artefakt dla C=32, kolejne walidacje od 32 do 3200:
+
+  * 107.7, -13.4, -6.6,
+  * 170.3, -34.4, 35.9,
+  * 230.0, -11.3, 47.2,
+  * 157.2, -14.3, 47.0,
+  * 216.9, -13.4, 47.2,
+  * 179.4, -14.4, 45.0,
+  * 259.4, -13.0, 56.7,
+  * 566.5, -13.0, 50.0,
+
+Eksperyment dla episode_falling_ratio=0.8: 210.3, -7.3, 44.0.
+
+Eksperyment dla ACTIONS: 208.5, -26.8, 84.5.
+
