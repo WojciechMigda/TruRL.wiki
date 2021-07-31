@@ -1,0 +1,20 @@
+Rozruch
+~~~~~~~
+
+Początkowe rozruchowe uruchomienia. 2021-07-21
+----------------------------------------------
+Testy przeprowadzane w kilku wariantach:
+
+* 'goły' VBS na tickach generowanych na base currency,
+* VBS na tickach generowanych na quote currency,
+* VBS na tickach generowanych na quote currency z opcją reset_ticks,
+* VBS na tickach generowanych na quote currency z opcją reset_ticks i algorytmem feed w wersji 2.
+
+Walidację modelu wprowadziłem dopiero po jakimś czasie. Jeszcze później wprowadziłem poprawki sugerowane przez clanga, które potencjalnie mogły mieć wpływ na wyniki uczenia. Rezultaty przed powyższymi zmianami skomentuję tylko ogólnie.
+
+Base currency ticks
+-------------------
+Domena ticków base currency nie będzie przeze mnie bardziej eksplorowana w przyszłości, ponieważ quote currency ticks mają większy sens.
+Wypiszę tylko jakie eksperymenty były przeprowadzane oraz ogólne komentarze:
+
+* ddd
