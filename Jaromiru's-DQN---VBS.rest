@@ -8,7 +8,7 @@ Testy przeprowadzane w kilku wariantach:
 * 'goły' VBS na tickach generowanych na base currency,
 * VBS na tickach generowanych na quote currency,
 * VBS na tickach generowanych na quote currency z opcją reset_ticks,
-* VBS na tickach generowanych na quote currency z opcją reset_ticks i algorytmem feed w wersji 2.
+* VBS na tickach generowanych na quote currency i algorytmem feed w wersji 2.
 
 Walidację na innym modelu niż treningowy wprowadziłem dopiero po jakimś czasie. Jeszcze później wprowadziłem poprawki sugerowane przez clanga, które potencjalnie mogły mieć wpływ na wyniki uczenia. Rezultaty przed powyższymi zmianami skomentuję tylko ogólnie.
 
@@ -53,4 +53,24 @@ Obserwacje:
 
 Quote currency ticks with reset_ticks (3)
 -----------------------------------------
+
+Podjęte eksperymenty:
+
+* zmiana liczby kaluzul, C=3200, 64, 50, 34, 32, 30, 24,
+* zmiana Threshold dla C=64, T=20k, 5k,
+
+Obserwacje:
+
+* artefakt również został zaobserwowany dla C=30, 32, oraz 34. Walidacje dawały odpowiednio:
+
+  * 136.4, 26.3, 77.5,
+  * 187.0, 13.6, 88.0,
+  * 193.8, 27.3, 60.4,
+
+* eksperyment ze zmianą T dla C=64 miał sprawdzić czy jest jakaś zależność T gdy podwoję C. Dlatego wybrałem T 2x większy i 2x mniejszy. Wyniki walidacji nie miały podobnego artefaktu jak dla C=32 i T=10k.
+
+Dwa kontrolne uruchomienia po wprowadzeniu poprawek clanga dla C=30 i C=32 nie wykazały obecności wcześniej obserwowanego artefaktu uczenia.
+
+Quote currency ticks with feed algo_ver=2  (4)
+----------------------------------------------
 
