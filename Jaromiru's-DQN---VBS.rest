@@ -10,11 +10,28 @@ Testy przeprowadzane w kilku wariantach:
 * VBS na tickach generowanych na quote currency z opcją reset_ticks,
 * VBS na tickach generowanych na quote currency z opcją reset_ticks i algorytmem feed w wersji 2.
 
-Walidację modelu wprowadziłem dopiero po jakimś czasie. Jeszcze później wprowadziłem poprawki sugerowane przez clanga, które potencjalnie mogły mieć wpływ na wyniki uczenia. Rezultaty przed powyższymi zmianami skomentuję tylko ogólnie.
+Walidację na innym modelu niż treningowy wprowadziłem dopiero po jakimś czasie. Jeszcze później wprowadziłem poprawki sugerowane przez clanga, które potencjalnie mogły mieć wpływ na wyniki uczenia. Rezultaty przed powyższymi zmianami skomentuję tylko ogólnie.
 
-Base currency ticks
--------------------
+Base currency ticks (1)
+-----------------------
 Domena ticków base currency nie będzie przeze mnie bardziej eksplorowana w przyszłości, ponieważ quote currency ticks mają większy sens.
 Wypiszę tylko jakie eksperymenty były przeprowadzane oraz ogólne komentarze:
 
-* ddd
+* balancing próbkowania ramek, episode_falling_ratio=0.5, 0.6, 0.7, 0.8, 0.9,
+* episode_falling_ratio=0.6, 0.7 ale z txn_fees=+/-0.1,
+* 2x mniejszy tick_size,
+* ACTIONS=HOLD, BUY100, SELL100, BUY50, SELL50,
+* ACTIONS=HOLD, BUY10, SELL10,
+* ACTIONS=HOLD, BUY30, SELL30,
+* ACTIONS=HOLD, BUY50, SELL50,
+* ACTIONS=HOLD, BUY70, SELL70,
+* ACTIONS=HOLD, BUY30, SELL70,
+
+Obserwacje:
+
+* walidacja zwykle pokazywała, że przy training data, które ma trend model uczył się tego trendu, czyli zakup na początku i nic poza tym,
+* w dwóch uruchomieniach, które walidowały też na dwóch dodatkowych przebiegach nie widać było żeby model uczył się czegoś poza trendem,
+
+Quote currency ticks (2)
+------------------------
+
