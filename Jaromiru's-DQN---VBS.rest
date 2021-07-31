@@ -35,3 +35,22 @@ Obserwacje:
 Quote currency ticks (2)
 ------------------------
 
+Tutaj już każde uruchomienie miało walidację na trzech przebiegach.
+
+Podjęte eksperymenty:
+
+* zmiana liczby kaluzul, C=3200, 1600, 800, 400, 200, 100, 50, 32, 25, 13,
+* balancing próbkowania ramek, episode_falling_ratio=0.5, 0.6, 0.7, 0.8, 0.9,
+* ACTIONS=HOLD, BUY10, SELL10,
+* ACTIONS=HOLD, BUY30, SELL30,
+* ACTIONS=HOLD, BUY50, SELL50,
+* ACTIONS=HOLD, BUY70, SELL70,
+* ACTIONS=HOLD, BUY70, SELL70, ale trenowane na przebiegu 2021-03-12,
+
+Obserwacje:
+
+* dziwny artefakt(?) dla C=32, który pokazywał, że model uczy się czegoś poza trendem. Walidacja dawała dla trzech przebiegów: 219.1, 17.6, oraz 62.4. Szczególnie dwie ostatnie wartości wskazywały na bilans większy niż trend.
+
+Quote currency ticks with reset_ticks (3)
+-----------------------------------------
+
