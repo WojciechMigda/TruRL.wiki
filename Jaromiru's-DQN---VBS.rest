@@ -114,23 +114,23 @@ Quote currency ticks with reset_ticks (3) + CLANG
 
 Te eksperymenty rozpocząłem z konfiguracją ACTIONS=HOLD, BUY70, SELL70.
 
-Pierwszy dla C=3200 nie dał wyników, które odbiegały od wcześniejszych. Tylko walidacja dla przebiegu 2021-05-12 dała wartość 61.3.
+Pierwszy :sup:`run1.sh` dla C=3200 nie dał wyników, które odbiegały od wcześniejszych. Tylko walidacja dla przebiegu 2021-05-12 dała wartość 61.3.
 
-Drugi eksperyment (run2.sh) zwiększył batch_size do 128. I tutaj pojawiła się niespodzianka, ponieważ po raz pierwszy dla C=3200 i episode_falling ratio=0.5 otrzymałem wyniki walidacji pokazujące coś więcej niż uczenie się trendu:
+Drugi eksperyment :sup:`run2.sh` zwiększył batch_size do 128. I tutaj pojawiła się niespodzianka, ponieważ po raz pierwszy dla C=3200 i episode_falling ratio=0.5 otrzymałem wyniki walidacji pokazujące coś więcej niż uczenie się trendu:
 
 * 243.7, 27.3, 65.5.
 
-Kolejny eksperyment zmniejszył C=1600. Niestety wyniki: 232.7, -10.1, 58.8.
+Kolejny eksperyment :sup:`run3.sh` zmniejszył C=1600. Niestety wyniki: 232.7, -10.1, 58.8.
 
-Następny eksperyment: C=800, batch_size=256: 165.4, 1.4, 72.3.
+Następny eksperyment :sup:`run4.sh` : C=800, batch_size=256: 165.4, 1.4, 72.3.
 
-Następny eksperyment: C=400, batch_size=512: 166.5, -4.6, 42.6.
+Następny eksperyment :sup:`run5.sh` : C=400, batch_size=512: 166.5, -4.6, 42.6.
 
-Kolejne podejście bazowało na wariancie z batch_size=128, ale zwiększyło specificity do s=8.0. I tu kolejna niespodzianka, bo walidacja pokazała zawrotny wynik dla drugiego przebiegu:
+Kolejne podejście :sup:`run6.sh` bazowało na wariancie z batch_size=128, ale zwiększyło specificity do s=8.0. I tu kolejna niespodzianka, bo walidacja pokazała zawrotny wynik dla drugiego przebiegu:
 
 * 182.1, 66.3, 39.7.
 
-Następny eksperyment sprawdzał sytuację gdy batch_size=640 oraz C=640. Bez niespodzianiek: 110.3, 13.8, 49.9.
+Następny eksperyment :sup:`run7.sh` sprawdzał sytuację gdy batch_size=640 oraz C=640. Bez niespodzianiek: 110.3, 13.8, 49.9.
 
 Kolejne kilka eksperymentów miało za zadanie sprawdzić jak wpłynie parametr GAMMA (czyli decay reward w przyszłość) na wyniki z batch_size=128.
 
