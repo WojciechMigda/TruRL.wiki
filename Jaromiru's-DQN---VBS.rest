@@ -142,3 +142,18 @@ Kolejne kilka eksperymentów miało za zadanie sprawdzić jak wpłynie parametr 
 Następny eksperyment :sup:`runC.sh` bazował na :sup:`run6.sh` i zwiększył specificity do s=25.0 przy batch_size=128. Wynik słaby: 42.4, 4.8, 2.6 . Podobnież dla s=50.0 :sup:`runD.sh` dostałem 101.1, 5.2, 32.3 .
 
 Kolejny eksperyment :sup:`runE.sh` zboczył z kursu, bo testował zmianę loss function, z L2 na L1+2(C=0.02) przy parametrach jak z :sup:`run6.sh`. Wynik nawet taki sobie: 75.3, 39.8, 89.8 .
+
+Kolejne dwa eksperymenty :sup:`runF.sh` i :sup:`runG.sh` zwiększyły batch_size dla s=25.0 i s=50.0 do odpowiednio 512 i 1024. Wyniki:
+
+* 141.2, 66.2, 87.7, :sup:`runF.sh`
+* 96.4, 43.7, 63.0, :sup:`runG.sh`
+
+W następnym uruchomieniu :sup:`runH.sh` sprawdziłem podmianę loss function na L1+2(C=0.02) dla :sup:`runF.sh` : 134.1, 21.7, 60.8 .
+
+Kolejny eksperyment :sup:`runI.sh` był wariantem :sup:`runF.sh` i wprowadził niezerowe fees=+/-0.1 . Rzoczarowujący wynik 239.2, -61.5, -14.5 .
+
+Uruchomienie :sup:`runJ.sh` sprawdziło dodanie fees bazując na :sup:`run6.sh` : 349.5, -12.9, 57.2, czyli uczenie trendu.
+
+Eksperyment :sup:`runK.sh` był wariantem :sup:`runJ.sh` z podmianą loss function na L1+2(C=0.10) : 515.4, -12.5, 62.1, czyli też uczenie trendu.
+
+Eksperyment :sup:`runL.sh` był odmianą :sup:`runF.sh` z podmienioną loss function na L1+2(C=0.10) : 150.4, 36.8, 109.9. 
