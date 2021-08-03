@@ -139,3 +139,6 @@ Kolejne kilka eksperymentów miało za zadanie sprawdzić jak wpłynie parametr 
 * GAMMA=0.3 --- 267.9, -12.5, 59.3, :sup:`runA.sh`
 * GAMMA=0.1 --- 247.7, -12.7, 61.0. :sup:`runB.sh`
 
+Następny eksperyment :sup:`runC.sh` bazował na :sup:`run6.sh` i zwiększył specificity do s=25.0 przy batch_size=128. Wynik słaby: 42.4, 4.8, 2.6 . Podobnież dla s=50.0 :sup:`runD.sh` dostałem 101.1, 5.2, 32.3 .
+
+Kolejny eksperyment :sup:`runE.sh` zboczył z kursu, bo testował zmianę loss function, z L2 na L1+2(C=0.02) przy parametrach jak z :sup:`run6.sh`. Wynik nawet taki sobie: 75.3, 39.8, 89.8 .
