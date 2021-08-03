@@ -134,8 +134,8 @@ Następny eksperyment :sup:`run7.sh` sprawdzał sytuację gdy batch_size=640 ora
 
 Kolejne kilka eksperymentów miało za zadanie sprawdzić jak wpłynie parametr GAMMA (czyli decay reward w przyszłość) na wyniki z batch_size=128.
 
-* GAMMA=0.9 --- 16.7, 7.1, 12.6,
-* GAMMA=0.5 --- 271.9, -12.0, 62.8,
-* GAMMA=0.3 --- 267.9, -12.5, 59.3,
-* GAMMA=0.1 --- 247.7, -12.7, 61.0.
+* GAMMA=0.9 --- 16.7, 7.1, 12.6, :sup:`run9.sh`
+* GAMMA=0.5 --- 271.9, -12.0, 62.8, :sup:`run8.sh`
+* GAMMA=0.3 --- 267.9, -12.5, 59.3, :sup:`runA.sh`
+* GAMMA=0.1 --- 247.7, -12.7, 61.0. :sup:`runB.sh`
 
